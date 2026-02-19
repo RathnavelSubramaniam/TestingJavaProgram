@@ -1,0 +1,79 @@
+Student Information Management System
+
+Faculty Information Management System
+
+Department Asset Management System
+
+Product Information System
+
+Contact App React Native
+
+Chat App React Native
+
+Material Service Tracker App React Native
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+townhall
+halooween
+
+
+Project-Folder
+   - index.html
+   - section1.html
+   -css
+     -styles.css
+   -images
+      -img1.jpg
+
+
+
+
+
+List-I
+--------
+Abish-MCA23
+anandh007
+Gurunath-Mca-23
+Jayashri-MCA23
+Kumudhapriya-Mca23
+pradeepmca23
+prakashkumarr2001@gmail.com
+ramchandar-mca2023
+Sanjay-Kumar-SK-MCA-23
+vellaipandi233@gmail.com
+VIGNESHSHANKARMCA23
+vishwa-mca2023
+
+
+List-II
+--------
+Abish-MCA23
+anandh007
+
+Jayashri-MCA23
+Kumudhapriya-Mca23
+pradeepmca23
+prakashkumarr2001@gmail.com
+ramchandar-mca2023
+
+vellaipandi233@gmail.com
+VIGNESHSHANKARMCA23
+vishwa-mca2023
+
+
+
+
+
+
